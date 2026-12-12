@@ -4,6 +4,8 @@
 
 # XGO-Duck
 
+[Start here for the modular V5 print sequence and accessory fit tests](accessories/README.md)
+
 **English** · [简体中文](README_CN.md)
 
 Board charging and troubleshooting: [English](PCBA/README.md) · [简体中文](PCBA/README_CN.md).

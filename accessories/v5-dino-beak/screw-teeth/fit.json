@@ -1,0 +1,50 @@
+{
+  "sampled_jaw_deg": [
+    0,
+    30,
+    0.25
+  ],
+  "minimum_clearances_mm_capped_at_2": {
+    "upper metal vs same-side pad": 0.5056688482499896,
+    "upper strip vs same-side pad": 1.904335409701146,
+    "lower metal vs same-side pad": 0.7468154907226534,
+    "lower strip vs same-side pad": 2.0,
+    "upper fittings vs face": 2.0,
+    "upper fittings vs ToF housing": 2.0,
+    "across jaws": 0.8080224669439201,
+    "upper fittings vs lower rigid jaw": 0.7981292879734971,
+    "upper fittings vs lower pad": 2.0,
+    "lower fittings vs upper rigid jaw": 1.5909363146754374,
+    "lower fittings vs upper pad": 2.0,
+    "lower fittings vs face": 2.0,
+    "lower fittings vs ToF housing": 2.0
+  },
+  "metal_outside_55deg_vfov_horizontal_margin_mm": 40.66625213623047,
+  "exterior_added_volume_mm3": {
+    "upper": 0.0,
+    "lower": 0.0
+  },
+  "material_removed_cm3": {
+    "upper": 0.15956961706551293,
+    "lower": 0.15932633651786074
+  },
+  "blind_bore_depth_on_axis_mm": {
+    "upper": [
+      3.228,
+      3.204
+    ],
+    "lower": [
+      3.2,
+      3.2
+    ]
+  },
+  "pocket_stock_clearance_verified_mm": 0.25,
+  "nut_roof_z_in_print_mm": {
+    "upper": 13.615,
+    "lower": 7.115
+  },
+  "volume_per_four_tooth_strip_cm3": {
+    "upper": 0.3253830482163528,
+    "lower": 0.283280032769479
+  }
+}
