@@ -37,8 +37,8 @@ def tooth(side,y):
     return key+neck+Manifold.batch_hull([*roots,tip]), key
 
 
-def build(side):
-    stock=CAD['read_stock'](STOCK[side])
+def build(side, read_stock=CAD['read_stock']):
+    stock=read_stock(STOCK[side])
     teeth=[];keys=[]
     for reach in STATIONS[side]:
         part,key=tooth(side,CAD['FRONT'][side]+reach)
@@ -57,7 +57,7 @@ def build(side):
     return dict(stock=stock,rigid=rigid,soft=soft,teeth=teeth,keys=keys)
 
 
-def fit(parts):
+def fit(parts, read_stock=CAD['read_stock'], tof_x=24.693):
     report={}
     for side,r in parts.items():
         outward=[]
@@ -74,10 +74,10 @@ def fit(parts):
     head,lower=parts.values()
     angle='static'
     jaw=FIT['jaw_pose']
-    upper_pad=CAD['read_stock']('MOUTH_UP_TPU').rotate((180,0,0)).translate((0,-43.840,11))
-    lower_pad=CAD['read_stock']('MOUTH_BOTTOM_TPU').translate((0,-15.54,2.8))
-    face=CAD['read_stock']('FACE').transform(((0,-1,0,0),(0,0,1,-54.848),(-1,0,0,33.258)))
-    tof=CAD['read_stock']('FACE_TOF').transform(((1,0,0,24.693),(0,0,-1,-48.048),(0,1,0,30.627)))
+    upper_pad=read_stock('MOUTH_UP_TPU').rotate((180,0,0)).translate((0,-43.840,11))
+    lower_pad=read_stock('MOUTH_BOTTOM_TPU').translate((0,-15.54,2.8))
+    face=read_stock('FACE').transform(((0,-1,0,0),(0,0,1,-54.848),(-1,0,0,33.258)))
+    tof=read_stock('FACE_TOF').transform(((1,0,0,tof_x),(0,0,-1,-48.048),(0,1,0,30.627)))
     gaps={}
     def gap(name,a,b):
         d=2.0 if b.is_empty() else a.min_gap(b,2.)

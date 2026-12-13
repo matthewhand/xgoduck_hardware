@@ -1,0 +1,126 @@
+{
+  "teeth": {
+    "upper": {
+      "roots": 8,
+      "solid_tpu_volume_cm3": 0.26736806280306297,
+      "displaced_rigid_volume_cm3": 0.07043739079566089,
+      "minimum_intersection_outward_shift_065mm_mm3": 2.6895693170733197,
+      "minimum_intersection_fore_aft_shift_065mm_mm3": 1.5835133993202093
+    },
+    "lower": {
+      "roots": 8,
+      "solid_tpu_volume_cm3": 0.206876388487009,
+      "displaced_rigid_volume_cm3": 0.07310085976436662,
+      "minimum_intersection_outward_shift_065mm_mm3": 3.217412448761448,
+      "minimum_intersection_fore_aft_shift_065mm_mm3": 1.8354664817932738
+    },
+    "upper_teeth_to_moving_chin_parts_lateral_bound_mm": 23.990999999999996,
+    "minimum_clearance_mm_capped_at_2": {
+      "upper teeth vs upper pad": 0.724434960355046,
+      "upper teeth vs face": 1.0618373548828117,
+      "upper teeth vs ToF housing": 2.0,
+      "lower teeth vs lower pad": 1.9418154907226537,
+      "opposing teeth": 0.7164738206066864,
+      "upper teeth vs lower shell": 2.0,
+      "upper teeth vs lower pad": 2.0,
+      "lower teeth vs upper shell": 0.949289885476957,
+      "lower teeth vs upper pad": 2.0,
+      "lower teeth vs face": 2.0,
+      "lower teeth vs ToF housing": 2.0
+    },
+    "sampled_jaw_deg": [
+      0,
+      30,
+      0.25
+    ],
+    "lower_chin_compatibility_mm_capped_at_50": {
+      "hatch excavation": 23.802067843781973,
+      "lid": 24.04828528190731,
+      "steel targets": 28.36304733275323,
+      "beard": 27.367662560036067,
+      "magnets": 28.590731959850206
+    },
+    "nominal_mass_change_g": 0.39684744087605334
+  },
+  "mask": {
+    "points_local_mm": [
+      [
+        -17,
+        44
+      ],
+      [
+        -30.1,
+        39.6
+      ],
+      [
+        17,
+        44
+      ],
+      [
+        30.1,
+        39.6
+      ]
+    ],
+    "stock_front_skin_mm": 0.7,
+    "magnet_end_skin_mm": 0.68,
+    "seated_target_steel_to_magnet_distance_mm": 1.49,
+    "keeper_shoulder_overlap_on_pull_mm3": 2.229,
+    "rear_entry_clear_radius_mm": 2.55,
+    "pocket_radial_stock_wall_at_least_mm": 1.0,
+    "sensor_half_angle_deg": 45,
+    "optical_overlap_mm3": {
+      "camera": 0.0,
+      "tof": 0.0
+    },
+    "head_hardware_clearance_mm": 3.179,
+    "jaw_range_deg": [
+      0,
+      30,
+      0.25
+    ],
+    "min_jaw_gap_mm_capped_at_15": 15.0,
+    "face_net_removed_cm3": 0.1041,
+    "mask_plastic_g_at_1p2": 4.321,
+    "tof_carrier_x_mm": 24.193,
+    "tof_carrier_overlap_mm3": 7.5e-06
+  },
+  "art": {
+    "body_shell_right-feather-flush": {
+      "accent_mm3": 99.4734,
+      "delta_mm3": 0.0
+    },
+    "head_bottom-feather-flush": {
+      "accent_mm3": 133.1471,
+      "delta_mm3": -0.0
+    },
+    "head_bottom-keyed-teeth-feather-flush": {
+      "accent_mm3": 133.1471,
+      "delta_mm3": -0.0
+    },
+    "body_shell_right-orbit-flush": {
+      "accent_mm3": 95.5071,
+      "delta_mm3": 0.0
+    },
+    "head_bottom-orbit-flush": {
+      "accent_mm3": 112.0902,
+      "delta_mm3": 0.0
+    },
+    "head_bottom-keyed-teeth-orbit-flush": {
+      "accent_mm3": 112.0902,
+      "delta_mm3": 0.0
+    },
+    "body_shell_right-chevron-flush": {
+      "accent_mm3": 125.2628,
+      "delta_mm3": 0.0
+    },
+    "head_bottom-chevron-flush": {
+      "accent_mm3": 161.9268,
+      "delta_mm3": -4e-06
+    },
+    "head_bottom-keyed-teeth-chevron-flush": {
+      "accent_mm3": 161.9268,
+      "delta_mm3": -4e-06
+    }
+  },
+  "stock_sha256": "978f205377949235f62bcc8dc282aa19d9ecb1b07d98c4c4557652ea00c93116"
+}

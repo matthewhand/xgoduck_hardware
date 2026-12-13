@@ -1,5 +1,7 @@
 # V5 slide-on backpack fit check
 
+For the current V5 project, use the [Mod Pack](../v5-mod-pack/README.md). This study retains earlier reference geometry.
+
 [Upstream comparison, assembly animation and rail sections](UPSTREAM-COMPARISON.md)
 
 [Backpack identification and reader fit](PACK-ID.md) · [Charging connections](CHARGING-WIRING.md) · [Guarded side-entry button access](BUTTON-ACCESS.md)

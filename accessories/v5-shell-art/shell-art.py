@@ -95,10 +95,13 @@ def decorate(stock, art, wall, finish, depth):
     return base, accent, change
 
 
-def write_3mf(path, base, accent, color):
+def write_3mf(path, base, accent, color, teeth=None):
     children = [(2, "Shell", base, 0)]
     if not accent.is_empty():
         children.append((3, "Artwork", accent, 1))
+    if teeth is not None:
+        # Object 4 is the parent. Keep the keys registered to the same origin.
+        children.append((5, "TPU teeth", teeth, 2))
     model_ns = "http://schemas.microsoft.com/3dmanufacturing/core/2015/02"
     with ZipFile(path, "w", ZIP_DEFLATED, compresslevel=3) as archive:
         archive.writestr("[Content_Types].xml", '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="model" ContentType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml"/></Types>')
@@ -106,7 +109,11 @@ def write_3mf(path, base, accent, color):
         with archive.open("3D/3dmodel.model", "w") as stream:
             def emit(markup):
                 stream.write(markup.encode("utf-8"))
-            emit(f'<model unit="millimeter" xml:lang="en-US" xmlns="{model_ns}"><resources><basematerials id="1"><base name="Shell" displaycolor="#384856"/><base name="Artwork" displaycolor="{color}"/></basematerials>')
+            emit(f'<model unit="millimeter" xml:lang="en-US" xmlns="{model_ns}"><resources><basematerials id="1">')
+            emit(f'<base name="Shell" displaycolor="#384856"/><base name="Artwork" displaycolor="{color}"/>')
+            if teeth is not None:
+                emit('<base name="TPU teeth" displaycolor="#E6A63C"/>')
+            emit('</basematerials>')
             for obj_id, name, solid, material in children:
                 mesh = solid.to_mesh()
                 emit(f'<object id="{obj_id}" type="model" name="{name}" pid="1" pindex="{material}"><mesh><vertices>')

@@ -44,7 +44,7 @@ def arc(value):
     return CREST*np.cos(theta), CREST*np.sin(theta)
 
 
-def fork():
+def fork(stop_angle=37.8):
     # Smaller left ear and shrouded right stop ear, joined by a rear crossbar.
     parts=[]
     for lo,hi,r in [(-7,-5,4.9),(5,7,8.0)]:
@@ -53,7 +53,7 @@ def fork():
         parts.append(Manifold.batch_hull([ear,heel]))
     parts.append(block(-7,7,-3.4,3.4,6.3,8.55))
     # The radial tongue touches each integral stop outside the simulation range.
-    for theta in [-37.8,37.8]:
+    for theta in [-stop_angle,stop_angle]:
         y,z=arc(theta)
         parts.append(rodx(3.4,5.3,1.12,y,z))
     return join(parts)-rodx(-9,9,1.64)

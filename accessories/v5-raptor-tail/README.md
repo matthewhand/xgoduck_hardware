@@ -1,5 +1,7 @@
 # Passive velociraptor tail for the V5 Duck
 
+For the current V5 project, use the [Mod Pack](../v5-mod-pack/README.md). This study retains earlier reference geometry.
+
 This removable backpack fits the **V5 audio/video enclosure with the V1.1 top-entry rails**. Its root pitches up and down, and its distal link yaws left and right. Both hinges move freely within printed stops. With the Duck upright, load and friction determine where the links settle. The CAD animation poses the joints by hand. An active tail would need actuators and a separate design.
 
 ![A side view of the Duck wearing the tail and an enlarged moving view of both passive joints](figures/tail-articulation.gif)

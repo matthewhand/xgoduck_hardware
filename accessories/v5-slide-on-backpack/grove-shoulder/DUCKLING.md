@@ -1,5 +1,7 @@
 # Duckling camera backpack
 
+Use the [camera-only deck and long pin](../stack/README.md) from the [V5 Mod Pack](../../v5-mod-pack/README.md). Reuse the cap from the fit test and exclude the second cap in the four-colour project.
+
 ![V5 on the left and the Grove lens in the miniature V5 head on the right](duckling-pocket.png)
 
 The V5-derived head forms a compartment around the Grove case. Its exterior is approximately **57 mm wide × 45 mm deep × 41 mm high**, excluding the shoulder mount. The Grove's lens sits in the eye above the orange bill. A recess on the short side gives the USB-C plug a straight path into the port.
@@ -15,6 +17,8 @@ The lens looks through the **49.5 × 30.5 mm** face. USB-C projects **0.5 mm** f
 The eye uses an estimated lens centre **12 mm from the USB-C end** of the plastic and **15.25 mm above the base**. With a 4.8 mm model lens radius, the CAD clears a 62° forward cone throughout a **±2 mm horizontal and vertical** offset around this estimate. The slide leaves room for the projecting socket. The side recess clears a 13 × 8 mm plug body with 28 mm of straight approach at the modelled socket centre. The actual socket centre, plug dimensions and separate Grove lead still need a bench check.
 
 The compartment allows **0.45 mm per side** of the bare housing, plus space for the socket projection. The **9 mm bottom notch** is sized for the modeled lead. Check its exit and bend radius with the cap fitted.
+
+Centre the head before fitting. The Duckling housing intersects the main head in a simulated +40° neck pitch pose. Remove Duckling before neck movement or recovery. The current Mod Pack pairs a head-only four-colour project with the reusable fit-test cap.
 
 ## Print options
 

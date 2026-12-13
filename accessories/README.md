@@ -1,5 +1,7 @@
 # V5 accessories and fit tests
 
+**[Current V5 Mod Pack](v5-mod-pack/README.md)** · [Assembly and print order](v5-mod-pack/PRINT.md). Choose a single build in Duck Lab before slicing. The studies below retain their earlier meshes for comparison.
+
 The original CAD studies in this fork use Luwu revision `4496fad`. For a new V1.1 build use the matched projects below. The U1 fit plates incorporate the newer body, holder and enclosure meshes from `2150167`. Keep the older CAD reference files separate from this set.
 
 1. Open the [stock V5 project](https://raw.githubusercontent.com/LuwuDynamics/xgoduck_hardware/71f294bdab26a8165b1837bdd7ae1d5ef75745ba/3DManufacturingFormat/xgoduckV5.3mf). Select your printer and start with plate 4 in 90A TPU for two foot pads and both mouth parts.

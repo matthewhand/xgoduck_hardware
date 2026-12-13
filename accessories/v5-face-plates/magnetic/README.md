@@ -1,5 +1,7 @@
 # Concealed mounts on the V5 face and jaw
 
+For the current V5 project, use the [Mod Pack](../../v5-mod-pack/README.md). This study retains earlier reference geometry.
+
 ![Actual V5 parts with the accessories off and fitted](off-and-on.png)
 
 The head and chin can be printed now and fitted with steel targets later. The mask and beard contain the magnets. The bare front face and underside of the beak retain their original outer skin. The optional tooth strips use separate flush holes in the sides.

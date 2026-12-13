@@ -54,8 +54,8 @@ def mask_local():
     return rim
 
 
-def magnetic_face():
-    return CAD['read_stock']('FACE')-to_print(repeat(target_void()))
+def magnetic_face(read_stock=CAD['read_stock']):
+    return read_stock('FACE')-to_print(repeat(target_void()))
 
 
 def target_discs():
@@ -97,9 +97,9 @@ def write_mask(solid,path,pockets=4):
     check_mask(Manifold(Mesh(points,faces)),pockets)
 
 
-def check():
-    stock=CAD['read_stock']('FACE')
-    face=magnetic_face()
+def check(read_stock=CAD['read_stock'], tof_x=24.693):
+    stock=read_stock('FACE')
+    face=magnetic_face(read_stock)
     plate=mask_local()
     keeps,steel,magnets=rear_keepers(),target_discs(),mask_magnets()
     for p in (face,keeper()):
@@ -123,9 +123,9 @@ def check():
     blocked=(to_print(keeps.translate((0,0,-.36)))^face).volume()
     assert blocked>.10,blocked
     active=front(plate)
-    fixed=CAD['read_stock']('HEAD_BOTTOM')
-    tof=CAD['read_stock']('FACE_TOF').transform(((1,0,0,24.693),(0,0,-1,-48.048),(0,1,0,30.627)))
-    pad=CAD['read_stock']('MOUTH_UP_TPU').rotate((180,0,0)).translate((0,-43.840,11))
+    fixed=read_stock('HEAD_BOTTOM')
+    tof=read_stock('FACE_TOF').transform(((1,0,0,tof_x),(0,0,-1,-48.048),(0,1,0,30.627)))
+    pad=read_stock('MOUTH_UP_TPU').rotate((180,0,0)).translate((0,-43.840,11))
     for s in (fixed,tof,pad):
         assert (active^s).volume()<.0001
     optics={}
@@ -153,7 +153,7 @@ def check():
                 n=np.cross(tri[1]-tri[0],tri[2]-tri[0])
                 n*=.02/max(np.linalg.norm(n),1e-9)
                 assert (Manifold.hull_points(np.vstack([tri+n,tri-n]))^outer).volume()<1e-6,tri.mean(0)
-    jaw=CAD['read_stock']('JAW')
+    jaw=read_stock('JAW')
     gap=min(BASE['jaw_pose'](jaw,a).min_gap(active,15) for a in np.arange(0,30.01,.25))
     assert gap>.2
     return dict(points_local_mm=POINTS,stock_front_skin_mm=.70,magnet_end_skin_mm=.68,

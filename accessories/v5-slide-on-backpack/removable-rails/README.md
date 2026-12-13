@@ -4,7 +4,9 @@ This replacement enclosure lets the Duck shed **both rails** before rolling. Sha
 
 ## Assembly
 
-1. Print the [flush receiver](print/flush-receiver-v1p1.stl), [left cartridge](print/left-rail-cartridge.stl) and [right cartridge](print/right-rail-cartridge.stl) in millimetres. Install the receiver in place of the upstream V1.1 enclosure.
+For the current V5 project, use [Mod Pack fit plate 01](../../v5-mod-pack/README.md) for the receiver and both cartridges. The original receiver below is 25.20 mm tall. The current one is 36.13 mm. Never combine the earlier receiver with the updated build.
+
+1. **Earlier 4496fad builds only**. Print the [flush receiver](print/flush-receiver-v1p1.stl), [left cartridge](print/left-rail-cartridge.stl) and [right cartridge](print/right-rail-cartridge.stl) in millimetres. Install the receiver in place of the upstream V1.1 enclosure.
 2. Pull a cartridge tongue slightly outward. With the cartridge displaced 5.8 mm toward the head, place both T-heads into the wider openings on the corresponding sidewall. Slide the cartridge toward the feet until the tongue seats in its pocket. Repeat on the other side. The left rail's cover notch faces the cover release tooth.
 3. Lower the top-entry backpack until its two stops and latch engage. Test by hand with electronics unpowered.
 4. For a pack-off roll, remove the cover, pull each cartridge tongue outward, slide the cartridge 5.8 mm toward the head and withdraw it sideways. All cartridge heads, ears and stops leave the Duck. The intake pockets stay recessed in the host enclosure.

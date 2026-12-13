@@ -1,5 +1,7 @@
 # Two-colour V5 shell art
 
+For the current V5 project, use the [Mod Pack](../v5-mod-pack/README.md). This study retains earlier reference geometry.
+
 Feather barbs, constellations and woven chevrons fit the V5 audio/video head underside, left and right body shells, and both outer thigh shells. Each printable 3MF contains one positioned assembly. Assign **Shell** and **Artwork** to two colours of the same filament on the U1. In Snapmaker Orca, keep the supplied parts together, enable the U1 printer profile and inspect the first layers in the sliced preview. [Snapmaker Orca quick start](https://wiki.snapmaker.com/en/snapmaker_orca/qsg.md)
 
 ![Three patterns on the exterior faces of the upstream head, body and thigh](shell-patterns.png)

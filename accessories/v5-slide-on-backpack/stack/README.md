@@ -1,5 +1,11 @@
 # Stackable backpack deck
 
+**Duckling without a tail**. Print the [camera deck](print/camera-deck.stl) directly over the [two-hole tail cover](../../v5-raptor-tail/print/tail-cover.stl), with two M3 × 12 screws and matching nuts. The feet extend to the cover. Omit the yoke. The Duckling has a built-in cartridge. Fit one long [side pin](print/side-pin.stl) and leave the top clear. A second cartridge collides with the camera support.
+
+Both revised decks clear a Ø5.70 × 2.60 mm head and Ø6.20 mm straight insertion envelope. A 12 mm screw projects about 1.5 mm past the modeled 2.3 mm nut. Check cable and hardware clearance on the printed part. Support the beam spanning 62.6 mm between feet. Check access to remove supports from the slot.
+
+## Original stack interface
+
 ![Seated and exploded view of the two cartridges](stack.png)
 
 The [deck](print/upper-deck.stl) shares the two original M3 yoke axes. Each foot adds 3 mm to the screw stack. Match the previous thread engagement and check for bottoming. For a dry fit, an original 8 mm screw would become an 11 mm screw of the same type.

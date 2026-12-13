@@ -1,5 +1,7 @@
 # V5 co-printed TPU teeth
 
+For the current V5 project, use the [Mod Pack](../../v5-mod-pack/README.md). This study retains earlier reference geometry.
+
 Print a replacement upper head-bottom and lower jaw with four individually keyed TPU teeth on each cheek, sixteen in total. The stock gripping pads still fit inside the mouth. Each rounded tooth has its own buried crossbar and uses no screws, nuts, clips or external rail.
 
 ![The co-printed upper and lower jaws next to smooth stock, with an enlarged side view and a section through one TPU key](figures/coprint-teeth.png)

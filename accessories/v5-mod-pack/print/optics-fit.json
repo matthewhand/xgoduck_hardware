@@ -1,0 +1,32 @@
+{
+  "assumed_half_angle_deg": 45,
+  "cone_apex_z_mm": 4.67405,
+  "sites": {
+    "camera": {
+      "site": [
+        -0.3805,
+        32.116
+      ],
+      "original_overlap_mm3": 0,
+      "revised_gap_mm": 4.8429
+    },
+    "tof_model": {
+      "site": [
+        19.6195,
+        32.116
+      ],
+      "original_overlap_mm3": 0,
+      "revised_gap_mm": 0.3179
+    },
+    "tof_aperture": {
+      "site": [
+        24.523,
+        32.1015
+      ],
+      "original_overlap_mm3": 81.49602,
+      "revised_gap_mm": 0.3535
+    }
+  },
+  "solid_g_at_1p2": 4.0476,
+  "magnet_roof_mm_from_bed": 13.17
+}
